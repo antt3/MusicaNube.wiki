@@ -24,11 +24,9 @@
 * Logged-in users can update(PUT) their playlist by adding new songs to it via a button available when viewing a song.
 * Logged-in users can DELETE their playlist via the delete button available when viewing their playlist.
  
-## Upvotes
-* Logged-in users can POST an upvote for a song.
-* Logged-in users can DELETE an upvote for a song.
-* Logged-in users can POST an upvote for a comment.
-* Logged-in users can DELETE an upvote for a comment.
+## Likes
+* Logged-in users can POST a like for a song.
+* Logged-in users can DELETE a like for a song.
 
 ## Bonus:
 * User pages
