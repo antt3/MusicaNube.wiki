@@ -1,4 +1,4 @@
-## User
+## Users
 * Users can sign-up and log-in from splash page, and log-out after being signed-in.
 * Users can use a Demo Login to navigate the site as a logged-in user without using sign-up.
 * Users not logged-in will be directed to splash page.
